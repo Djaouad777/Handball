@@ -258,6 +258,37 @@
   .video-row.reverse .video-media { order: 2; }
   .video-row.reverse .video-copy { order: 1; }
 
+  .showreel {
+    max-width: 920px;
+    margin: 0 auto 72px;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .showreel .video-media {
+    width: 100%;
+  }
+
+  .showreel .video-copy {
+    align-items: center;
+    text-align: center;
+  }
+
+  .showreel .video-copy h3 {
+    font-size: 2rem;
+  }
+
+  .showreel .badge {
+    margin: 0 auto;
+  }
+
+  .showreel .yt-fallback {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
   .video-media {
     position: relative;
     width: 100%;
@@ -410,6 +441,19 @@
     }
     .stat-strip { gap: 8px; }
     .stat { min-width: 96px; padding: 10px 14px; }
+    .showreel { padding: 0 16px; gap: 18px; margin-bottom: 56px; }
+    .showreel .video-copy h3 { font-size: 1.6rem; }
+  }
+
+  @media (max-width: 480px) {
+    header { padding: 40px 16px 22px; }
+    .stat { min-width: 84px; padding: 8px 10px; }
+    .stat .value { font-size: 0.92rem; }
+    .videos { padding: 0 16px 70px; gap: 44px; }
+    .showreel { padding: 0 16px; }
+    .card-wrap { padding: 8px 16px 36px; }
+    .video-copy h3 { font-size: 1.25rem; }
+    .play-btn { width: 52px; height: 52px; }
   }
 </style>
 </head>
@@ -451,62 +495,64 @@
 </div>
 
 <div class="divider"><hr></div>
+<div class="section-title">Highlight Showreel</div>
+
+<div class="showreel">
+  <div class="video-media" data-video-id="kCLbbzvGta4"></div>
+  <div class="video-copy">
+    <span class="badge">🥉 Bronze Medal</span>
+    <h3>Jeux Méditerranéens 2026</h3>
+    <p>3rd place · bronze medal finish at the 2026 Mediterranean Games.</p>
+  </div>
+</div>
+
+<div class="divider"><hr></div>
 <div class="section-title">Match &amp; Highlight Reel</div>
 
 <div class="videos">
 
   <div class="video-row">
-    <div class="video-media" data-video-id="kCLbbzvGta4"></div>
-    <div class="video-copy">
-      <span class="video-index">Video 01</span>
-      <span class="badge">🥉 Bronze Medal</span>
-      <h3>Jeux Méditerranéens 2026</h3>
-      <p>3rd place · bronze medal finish at the 2026 Mediterranean Games.</p>
-    </div>
-  </div>
-
-  <div class="video-row reverse">
-    <div class="video-media" data-video-id="Hlou42me87Q"></div>
-    <div class="video-copy">
-      <span class="video-index">Video 02</span>
-      <h3>Match highlights</h3>
-      <p>Description coming soon — tell me what this clip shows and I'll add it.</p>
-    </div>
-  </div>
-
-  <div class="video-row">
     <div class="video-media" data-video-id="9tBHLD3El1g"></div>
     <div class="video-copy">
-      <span class="video-index">Video 03</span>
-      <h3>Match highlights</h3>
-      <p>Description coming soon — tell me what this clip shows and I'll add it.</p>
+      <span class="video-index">Video 01</span>
+      <h3>Algeria vs Tunisia</h3>
+      <p>Match highlights · Jeux Méditerranéens 2026.</p>
     </div>
   </div>
 
   <div class="video-row reverse">
     <div class="video-media" data-video-id="Kp7Q1agBqUg"></div>
     <div class="video-copy">
-      <span class="video-index">Video 04</span>
-      <h3>Match highlights</h3>
-      <p>Description coming soon — tell me what this clip shows and I'll add it.</p>
+      <span class="video-index">Video 02</span>
+      <h3>Algeria vs Greece</h3>
+      <p>Match highlights · Jeux Méditerranéens 2026.</p>
     </div>
   </div>
 
   <div class="video-row">
     <div class="video-media" data-video-id="FsQ6y2ZC6xg"></div>
     <div class="video-copy">
-      <span class="video-index">Video 05</span>
-      <h3>Match highlights</h3>
-      <p>Description coming soon — tell me what this clip shows and I'll add it.</p>
+      <span class="video-index">Video 03</span>
+      <h3>Algeria vs Egypt</h3>
+      <p>Match highlights · Jeux Méditerranéens 2026.</p>
     </div>
   </div>
 
   <div class="video-row reverse">
     <div class="video-media" data-video-id="FV7QvP2svnA"></div>
     <div class="video-copy">
-      <span class="video-index">Video 06</span>
-      <h3>Match highlights</h3>
-      <p>Description coming soon — tell me what this clip shows and I'll add it.</p>
+      <span class="video-index">Video 04</span>
+      <h3>Algeria vs Cyprus</h3>
+      <p>Match highlights · Jeux Méditerranéens 2026.</p>
+    </div>
+  </div>
+
+  <div class="video-row">
+    <div class="video-media" data-video-id="Hlou42me87Q"></div>
+    <div class="video-copy">
+      <span class="video-index">Video 05</span>
+      <h3>Slovenia training stage</h3>
+      <p>Training camp highlights ahead of the tournament.</p>
     </div>
   </div>
 
