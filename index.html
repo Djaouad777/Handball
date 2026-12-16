@@ -170,6 +170,17 @@
 
   .stat.contact .value { font-size: 0.92rem; font-weight: 500; }
 
+  a.stat.contact {
+    text-decoration: none;
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  a.stat.contact:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+
   /* ---------- Player card ---------- */
   .card-wrap {
     display: flex;
@@ -529,14 +540,14 @@
     <span class="label">Age</span>
     <span class="value">25</span>
   </div>
-  <div class="stat contact">
+  <a class="stat contact" href="https://wa.me/213698732164" target="_blank" rel="noopener">
     <span class="label">Tel</span>
     <span class="value">06 98 73 21 64</span>
-  </div>
-  <div class="stat contact">
+  </a>
+  <a class="stat contact" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=walidabedboumediene@gmail.com" target="_blank" rel="noopener">
     <span class="label">Email</span>
     <span class="value">walidabedboumediene@gmail.com</span>
-  </div>
+  </a>
 </div>
 
 <div class="card-wrap">
@@ -606,7 +617,7 @@
     <div class="video-copy">
       <span class="video-index">Video 05</span>
       <h3>Slovenia training stage</h3>
-      <p>🔥 PREPARATION FOR THE 2026 MEDITERRANEAN GAMES 🇩🇿💪</p>
+      <p>PREPARATION FOR THE 2026 MEDITERRANEAN GAMES</p>
     </div>
   </div>
 
